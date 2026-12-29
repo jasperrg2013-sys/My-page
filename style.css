@@ -1,0 +1,63 @@
+body {
+  background-color: #010c20;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+
+p {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+nav {
+    background-color: #173653;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    transition: 0.5s ease;
+}
+
+nav a:hover {
+    color: #0dc3d4;
+    text-decoration: underline;
+}
+
+h2 {
+
+    color:#ffffff;
+
+
+
+
+}
+
+body {
+    background-color: #061426;
+    background-image: radial-gradient(#173653 1px, transparent 1px);
+    background-size: 25px 25px;
+}
+
+a {
+    color: #0dc3d4;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.5s ease;
+    
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
