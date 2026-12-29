@@ -1,9 +1,11 @@
 <head>
-    <link rel="icon" type="image/png" href="Favicon.png"
+    <link rel="icon" type="image/png" href="Favicon.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 
-
+<button id="backToTop" onclick="scrollToTop()">↑</button>
  <link rel="stylesheet" href="style.css">
+ 
 <h1>Welcome to my page!</h1>
 
 <nav>
@@ -13,26 +15,50 @@
     <a href="#contact">My Contacts</a>
 </nav>
 
-<h2 id="about">About Me:</h2>
-<p>My name is Jasper, </p>
-<p>I'm a 13 year old hackclubber based in the UK</p>
-<p>I mainly do hardware but I'm trying to learn software!
-<p>I'll be at Opensauce 2027 so I'll see you there!</p>
-</p>
-<br>
-<h2 id="hobbies">My Hobbies:</h2>
-<p>I like going outside and climbing trees</p>
-<p>I also enjoy making and 3D printing things</p>
-<p>I love talking to the Hack club community</p>
-<br>
-<h2 id="Experience">My Experience:</h2>
-<p>I've mastered the CAD software Fusion</p>
-<p>I'm skilled with 3D printers and other machines</p>
-<p>My specialty is Hardware and electronics</p>
+<div class="card">
+    <h2 id="about">About Me:</h2>
+    <p>My name is Jasper, </p>
+    <p>I'm a 13 year old hackclubber based in the UK</p>
+    <p>I mainly do hardware but I'm trying to learn software!
+    <p>I'll be at Opensauce 2027 so I'll see you there!</p>
+    </p>
+</div>
+
 <br>
 
-<h2 id="contact">Contact Me:</h2>
-<a>Email: jasperrg2013@gmail.com</p>
-<a>Discord: @autisnerd </p>
-<a>Github: jasperrg2013-sys</p>
+<div class="card">
+    <h2 id="hobbies">My Hobbies:</h2>
+    <p class="typewriter">I like going outside and climbing trees</p>
+    <p class="typewriter">I also enjoy making and 3D printing things</p>
+    <p class="typewriter">I love talking to the Hack club community</p>
+</div>
+
 <br>
+
+<div class="card">
+    <h2 id="Experience">My Experience:</h2>
+    <p class="typewriter">I've mastered the CAD software Fusion</p>
+    <p class="typewriter">I'm skilled with 3D printers and other machines</p>
+    <p class="typewriter">My specialty is Hardware and electronics</p>
+</div>
+
+<br>
+
+<div class="card">
+    <h2 id="contact">Contact Me:</h2>
+    <a class="typewriter">Email: jasperrg2013@gmail.com</p>
+    <a class="typewriter">Discord: @autisnerd </p>
+    <a class="typewriter">Github: jasperrg2013-sys</p>
+</div>
+<script src="java.js"></script>
+<br>
+
+<script>
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+</script>
+
